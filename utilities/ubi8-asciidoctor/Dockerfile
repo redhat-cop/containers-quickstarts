@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi8/python-312@sha256:0de728ed4d9c6ff50645cbf56afed644b510c3d673348bbcf8d1ac2ca2d37157
+FROM registry.access.redhat.com/ubi8/python-312@sha256:1c6fecdee9a46db367044427e196e9637cf79f62e18e43e77cb8421f2fc81655
 
 LABEL MAINTAINERS="Red Hat Services"
 
